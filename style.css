@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.upload-container {
+  width: 500px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.drop-zone {
+  border: 2px dashed #00f5ff;
+  padding: 40px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.drop-zone.dragover {
+  background: rgba(0,255,255,0.2);
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background: #00f5ff;
+  color: black;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.file-list {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.file-item {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.progress-bar {
+  height: 6px;
+  background: #00f5ff;
+  width: 0%;
+  border-radius: 5px;
+  margin-top: 5px;
+  transition: width 0.3s;
+}
+
+img.preview {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 5px;
+}
